@@ -1,6 +1,6 @@
 # Preface
-[Contest](http://acm.hust.edu.cn/vjudge/contest/view.action?cid=113287)
-[Homepage&Testdata](http://maratona.ime.usp.br/hist/2013/primeira-fase/)
+[Contest](http://acm.hust.edu.cn/vjudge/contest/view.action?cid=113287)  
+[Homepage&Testdata](http://maratona.ime.usp.br/hist/2013/primeira-fase/)  
 LA6525~6534
 # A
 把每行和每列中被士兵隔绝开的段当做点，相交处当做边，求最大匹配。类似于UVA11419。
