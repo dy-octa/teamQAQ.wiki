@@ -2,6 +2,8 @@
 [Contest](http://acm.zju.edu.cn/onlinejudge/showContestProblems.do?contestId=369)
 # A
 略
+# C
+模拟题意即可
 # D
 考虑每个日期对应的周次每2800年形成一个循环，循环内暴力即可。
 # G
