@@ -8,4 +8,4 @@ Welcome to the teamQAQ wiki!
 [ACM‐ICPC Regionals 2013 :: Latin America](https://github.com/dy-octa/teamQAQ/wiki/ACM%E2%80%90ICPC-Regionals-2013-::-Latin-America)  
 [ACM‐ICPC Regionals 2013 :: North America Greater NY](https://github.com/dy-octa/teamQAQ/wiki/ACM%E2%80%90ICPC-Regionals-2013-::-North-America--Greater-NY)  
 [ACM‐ICPC Regionals 2013 :: North America Mid Atlantic USA](https://github.com/dy-octa/teamQAQ/wiki/Regionals-2013-::-North-America---Mid-Atlantic-USA)  
-[ACM‐ICPC Regionals 2013 :: Europe Southwestern](https://github.com/dy-octa/teamQAQ/wiki/ACM%E2%80%90ICPC-Regionals-2013-::-Europe---Southwestern)  
+[ACM‐ICPC Regionals 2013 :: Europe Southeastern](https://github.com/dy-octa/teamQAQ/wiki/ACM%E2%80%90ICPC-Regionals-2013-::-Europe-Southeasternn)  
