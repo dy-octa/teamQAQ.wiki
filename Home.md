@@ -11,3 +11,4 @@ Welcome to the teamQAQ wiki!
 [ACM‐ICPC Regionals 2013 :: Europe Southeastern](https://github.com/dy-octa/teamQAQ/wiki/ACM%E2%80%90ICPC-Regionals-2013-::-Europe-Southeastern)  
 [ACM‐ICPC Regionals 2013 :: Europe Southwestern](https://github.com/dy-octa/teamQAQ/wiki/ACM%E2%80%90ICPC-Regionals-2013-::-Europe-Southwestern)  
 [Helvetic Coding Contest 2016](https://github.com/dy-octa/teamQAQ/wiki/Helvetic-Coding-Contest-2016)
+[ACM‐ICPC Regionals 2013 :: Europe Central](https://github.com/dy-octa/teamQAQ/wiki/ACM%E2%80%90ICPC-Regionals-2013-::-Europe---Central)
